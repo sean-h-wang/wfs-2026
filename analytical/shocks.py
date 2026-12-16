@@ -11,25 +11,25 @@ class NormalShocks:
     @staticmethod
     def pressure_ratio(M1):
         if M1 < 1:
-            raise ValueError("Normal shocks cannot form in subsonci flow.")
+            raise ValueError("Normal shocks cannot form in subsonic flow.")
         return (2 * GAMMA * M1**2 - (GAMMA - 1)) / (GAMMA + 1)
     
     @staticmethod
     def temperature_ratio(M1):
         if M1 < 1:
-            raise ValueError("Normal shocks cannot form in subsonci flow.")
+            raise ValueError("Normal shocks cannot form in subsonic flow.")
         return (2 * GAMMA * M1**2 - (GAMMA - 1)) * ((GAMMA - 1) * M1**2 + 2) / ((GAMMA + 1)**2 * M1**2)
     
     @staticmethod
     def density_ratio(M1):
         if M1 < 1:
-            raise ValueError("Normal shocks cannot form in subsonci flow.")
+            raise ValueError("Normal shocks cannot form in subsonic flow.")
         return (GAMMA + 1) * M1**2 / ((GAMMA-1) * M1**2 + 2)
     
     @staticmethod
     def post_shock_mach(M1):
         if M1 < 1:
-            raise ValueError("Normal shocks cannot form in subsonci flow.")
+            raise ValueError("Normal shocks cannot form in subsonic flow.")
         return math.sqrt(((GAMMA - 1)* M1**2 + 2) / (2 * GAMMA * M1**2 - (GAMMA - 1)))
     
 
